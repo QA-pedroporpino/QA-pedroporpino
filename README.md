@@ -1,66 +1,29 @@
-# Hi 👋, I'm Pedro Porpino
+# Hi, I’m Pedro Porpino
 
-**QA Engineer | Test Automation | JavaScript | Playwright | Cypress | API Testing | CI/CD**
+**QA Automation Engineer | End-to-end tests, backend APIs, and CI/CD**
 
----
+I’m a QA engineer based in Rio de Janeiro. I like figuring out where a user journey can break, finding the smallest test that catches the problem, and making sure it gets run again.
 
-## 🔍 About Me
+At **Accenture**, I write backend and API tests with **Python and pytest**, checking REST APIs and business rules. At **Kompa Saúde**, I built Playwright tests for healthcare workflows, tested APIs with Postman and Newman, and ran automated suites in GitHub Actions. At **Curta**, I started with manual and exploratory testing before adding regression coverage with Cypress and Selenium.
 
-Before I ever wrote a test script, I was already working with front-ends, backends, tech leads, data engineers.
+I also used to teach technical English to software developers. That experience still helps me explain bugs clearly and talk through trade-offs with technical and non-technical teammates. I work in English and speak Spanish fluently.
 
-I used to teach technical English for software developers at DevSpeak Academy, helping them improve communication in global development teams.
-Today, I turn all that into tests that support real decisions.
+## What I work with
 
-I’ve worked on educational streaming platforms where I tested and automated complex flows using **Selenium with Python**, and **Cypress with JavaScript**.
+| Area | Tools and practices |
+| --- | --- |
+| Web and end-to-end testing | Playwright, Cypress, Selenium, TypeScript, JavaScript |
+| Backend and API testing | Python, pytest, REST APIs, Postman, Newman |
+| Data and delivery | SQL, PostgreSQL, Git, GitHub Actions, CI/CD |
+| Test design and collaboration | Exploratory, functional, integration, and regression testing; bug reporting in Jira |
+| AI-assisted test development | Claude Code for drafting and maintaining tests, with manual review of generated code and assertions |
 
-I’m a **Test Automation Engineering Analyst at Accenture**, where I work on backend and API testing and build automated tests with **Python and pytest**.
+I’m currently learning load and performance testing with Apache JMeter.
 
-Previously, at **Kompa Saúde**, a health tech company, I:
-- Built automated tests with **Playwright and TypeScript**
-- Ran API tests with **Postman and Newman**
-- Ran automated test suites in CI with **GitHub Actions**
+## Featured project: Samba Que Elas Querem
 
-I’m passionate about building confidence in software, by preventing bugs before they ever reach production.
+I built and maintain the [official website for Samba Que Elas Querem](https://sambaqueelasquerem.com.br/), a Brazilian samba group. I put together a suite of **50+ automated tests** in Playwright and TypeScript and set it up to run in CI. It’s a project where I get to own both the site and how it’s tested.
 
----
+## Let’s connect
 
-## 🛠️ Tech Stack
-
-### 🚀 Test Automation  
-![Playwright](https://img.shields.io/badge/Playwright-45ba63?style=for-the-badge&logo=playwright&logoColor=white)  
-![Cypress](https://img.shields.io/badge/Cypress-444444?style=for-the-badge&logo=cypress&logoColor=white)  
-![Selenium](https://img.shields.io/badge/Selenium-43b02a?style=for-the-badge&logo=selenium&logoColor=white)  
-![Newman](https://img.shields.io/badge/Newman-3e8b93?style=for-the-badge&logo=postman&logoColor=white)
-
-### 🧪 API Testing  
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)  
-![Newman](https://img.shields.io/badge/Newman-3e8b93?style=for-the-badge&logo=postman&logoColor=white)
-
-### 📊 Performance  
-![K6](https://img.shields.io/badge/K6-4b4b77?style=for-the-badge&logo=k6&logoColor=white)
-
-### 💻 Programming Languages  
-![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=black)  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white)
-
-### ⚙️ CI/CD  
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
----
-
-## 🎬 QA Series – *"Behind the Test"*
-
-I'm creating a mini-series where I automate tests on globally recognized platforms, showing real-world problems and test strategies from a QA perspective:
-
-- 🎧 **Episode 1** – Testing Spotify as a guest (coming soon...)
-- 🔐 **Episode 2** – Login flow validation on Netflix (coming soon...)
-- 👟 **Episode 3** – Product filtering and checkout attempt on Nike.com (coming soon...)
-
-Each episode comes with source code, a video demo, and a technical breakdown of the risks, validations, and impact.
-
----
-
-## 📫 Let's connect!
-
-- 🌐 [LinkedIn](https://www.linkedin.com/in/pedro-porpino-482a36228/)
+[LinkedIn](https://www.linkedin.com/in/pedro-porpino-482a36228/)
