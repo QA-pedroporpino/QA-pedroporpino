@@ -13,10 +13,12 @@ Today, I turn all that into tests that support real decisions.
 
 I’ve worked on educational streaming platforms where I tested and automated complex flows using **Selenium with Python**, and **Cypress with JavaScript**.
 
-Currently, I work at **Kompa Saúde**, a health tech company that uses AI to improve healthcare. There, I:
-- Write automated tests with **Playwright and TypeScript**
-- Run API tests using **Postman and Newman**
-- Trigger automated test runs in the **cloud with GitHub Actions**
+I’m a **Test Automation Engineering Analyst at Accenture**, where I work on backend and API testing and build automated tests with **Python and pytest**.
+
+Previously, at **Kompa Saúde**, a health tech company, I:
+- Built automated tests with **Playwright and TypeScript**
+- Ran API tests with **Postman and Newman**
+- Ran automated test suites in CI with **GitHub Actions**
 
 I’m passionate about building confidence in software, by preventing bugs before they ever reach production.
 
@@ -61,5 +63,4 @@ Each episode comes with source code, a video demo, and a technical breakdown of 
 
 ## 📫 Let's connect!
 
-- 🌐 [LinkedIn](https://linkedin.com/in/pedro-porpino)
-- 📧 pedrorpopino@id.uff.br
+- 🌐 [LinkedIn](https://www.linkedin.com/in/pedro-porpino-482a36228/)
